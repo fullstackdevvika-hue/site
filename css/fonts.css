@@ -1,0 +1,33 @@
+@import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Playwrite+MX+Guides&family=Playwrite+RO:wght@100..400&display=swap');
+
+
+
+body {
+    font-size: 20px;
+}
+
+.sizes {
+    font-size: 14px;
+}
+
+.font_weight {
+    font-weight: 500;
+}
+
+.font_family {
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.font_family_google {
+    font-family: "Playwrite MX Guides", cursive;
+}
+
+@font-face {
+    font-family: "SpecialGothicExpandedOne-Regular";
+    src: url('../fonts/SpecialGothicExpandedOne-Regular.ttf');
+}
+
+.font_family_google_folder {
+    font-family: "SpecialGothicExpandedOne-Regular";
+    font-size: 50px;
+}

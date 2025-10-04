@@ -1,0 +1,16 @@
+.percents {
+    border: darkblue solid 1px;
+    width: 50%;
+    height: 200px
+}
+
+.pixely {
+    border: rgb(5, 80, 44) solid 1px;
+    width: 1000px;
+    height: 200px
+}
+
+.vw {
+    border: rgb(234, 18, 18) solid 1px;
+    width: 100vw;
+}

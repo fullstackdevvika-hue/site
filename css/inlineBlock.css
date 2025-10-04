@@ -1,0 +1,39 @@
+.shapka {
+    background-color: rgb(38, 139, 255);
+    height: 200px;
+}
+
+.generalDiv {
+    height: 200px;
+    background-color: yellow;
+}
+
+.generalDiv .inline {
+    display: inline-block;
+    width: 100px;
+    height: 100px;
+    background-color: green;
+    margin: 50px 200px;
+}
+
+.generalDiv .inlineIninline {
+    display: inline-block;
+    position: relative;
+    width: 100px;
+    height: 100px;
+    background-color: green;
+    margin: 50px 200px;
+}
+
+.generalDiv .inlineIninline .children {
+    position: absolute;
+    width: 50px;
+    height: 50px;
+    background-color: rgb(255, 4, 4);
+    margin: 25px;
+}
+
+.footer {
+    background-color: rgb(38, 139, 255);
+    height: 200px;
+}

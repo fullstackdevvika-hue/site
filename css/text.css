@@ -1,0 +1,36 @@
+.center {
+    text-align: center;
+}
+
+.left {
+    text-align: left;
+}
+
+.right {
+    text-align: right;
+}
+
+.textDecoration {
+    text-decoration: underline;
+}
+
+.textDecorationNone {
+    text-decoration: none;
+}
+
+.textDecorationOverline {
+    text-decoration: overline;
+}
+
+.textDecorationlineThrough {
+    text-decoration: line-through;
+}
+
+.leterSpacing {
+    letter-spacing: 30px;
+}
+
+.lineHeight {
+    line-height: 40px;
+    word-wrap: break-word;
+}

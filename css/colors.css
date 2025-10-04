@@ -1,0 +1,56 @@
+table {
+    border: solid red 1px;
+    width: 80%;
+}
+
+td {
+    border: solid black 1px;
+    width: 50%;
+    height: 100px;
+}
+
+.color {
+    background-color: pink;
+    text-align: center;
+}
+
+.grid {
+    background-color: #eb1624;
+    text-align: center;
+}
+
+.displayBlock {
+    background-color: #4000ff;
+    text-align: center;
+    width: 100%;
+    display: block;
+}
+
+.displayNone {
+    background-color: #4000ff;
+    text-align: center;
+    width: 100%;
+    display: none;
+}
+
+.opacity02 {
+    opacity: 0.2;
+    background-color: #a62701;
+    text-align: center;
+}
+
+.opacity05 {
+    opacity: 0.5;
+    background-color: #a62701;
+    text-align: center;
+}
+
+.rgba {
+    background-color: rgb(240, 8, 8, 0.5);
+    text-align: center;
+}
+
+.gradient {
+    text-align: center;
+    background: radial-gradient(red, yellow, green);
+}

@@ -1,0 +1,84 @@
+body {
+    text-align: center;
+}
+
+table {
+    border: solid red 1px;
+    width: 55%;
+}
+
+td {
+    border: solid black 1px;
+    height: 200px;
+    background-color: burlywood;
+}
+
+.picture1 {
+    background-image: url('./../img/picture1.jpg');
+    background-repeat: no-repeat;
+    font-size: 45px;
+}
+
+.picture2 {
+    background-image: url('./../img/picture2.jpg');
+    background-repeat: no-repeat;
+    font-size: 45px;
+}
+
+.cover1 {
+    background-image: url('./../img/picture1.jpg');
+    background-repeat: no-repeat;
+    font-size: 45px;
+    background-size: cover;
+}
+
+.cover2 {
+    background-image: url('./../img/picture2.jpg');
+    background-repeat: no-repeat;
+    font-size: 45px;
+    background-size: cover;
+}
+
+.contain1 {
+    background-image: url('./../img/picture1.jpg');
+    background-repeat: no-repeat;
+    font-size: 45px;
+    background-size: contain;
+
+}
+
+.contain2 {
+    background-image: url('./../img/picture2.jpg');
+    background-repeat: no-repeat;
+    font-size: 45px;
+    background-size: contain;
+}
+
+.Stopercents1 {
+    background-image: url('./../img/picture1.jpg');
+    background-repeat: no-repeat;
+    font-size: 45px;
+    background-size: 100% 100%;
+
+}
+
+.Stopercents2 {
+    background-image: url('./../img/picture2.jpg');
+    background-repeat: no-repeat;
+    font-size: 45px;
+    background-size: 100% 100%;
+}
+
+.ps1 {
+    background-image: url('./../img/picture4.png');
+    background-repeat: no-repeat;
+    font-size: 45px;
+    background-size: 100% 100%;
+}
+
+.ps2 {
+    background-image: url('./../img/picture44.png');
+    background-repeat: no-repeat;
+    font-size: 45px;
+    background-size: 100% 100%;
+}

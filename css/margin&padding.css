@@ -1,0 +1,41 @@
+.header {
+    z-index: 2;
+    height: 150px;
+    width: 100%;
+    background-color: brown;
+    position: fixed;
+}
+
+
+.img {
+    float: left;
+    /* margin: 30px; */
+
+    /* margin-right: 35px;
+    margin-top: 40px;
+    margin-bottom: 50px; */
+
+    /* margin: 1px 20px 4px 0px */
+
+    margin: 10px 30px;
+    border: red 1px solid;
+    padding: 30px;
+}
+
+.button {
+    padding: 20px 70px;
+}
+
+.content {
+    z-index: 1;
+    position: relative;
+    top: 200px
+}
+
+.support {
+    position: fixed;
+    z-index: 999;
+    width: 100;
+    bottom: 10%;
+    right: 20px
+}
